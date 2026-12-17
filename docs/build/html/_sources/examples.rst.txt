@@ -42,6 +42,8 @@ The repository contains the following examples:
 15) The accompanied code for the Multi-Period Entropy Pooling article by
     :cite:t:`KristensenVorobets2026a`. Note that this code uses the
     `Investment Analysis module <https://fortitudo.tech/solutions>`_.
+16) The accompanied code for the Relative Entropy Derivaties Valuation article by
+    :cite:t:`KristensenVorobets2026b`.
 
 Watch this `YouTube playlist <https://www.youtube.com/playlist?list=PLfI2BKNVj_b2rurUsCtc2F8lqtPWqcs2K>`_
 for a walkthrough of the package's functionality and examples. The examples are

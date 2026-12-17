@@ -1,5 +1,5 @@
 # fortitudo.tech - Novel Investment Technologies.
-# Copyright (C) 2021-2025 Fortitudo Technologies.
+# Copyright (C) 2021-2026 Fortitudo Technologies.
 
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -38,7 +38,7 @@ copyright = '2021-2026, Fortitudo Technologies'
 author = 'Fortitudo Technologies'
 
 # The full version, including alpha/beta/rc tags
-version = 'v1.2.5'
+version = 'v1.2.6'
 
 
 # -- General configuration ---------------------------------------------------
